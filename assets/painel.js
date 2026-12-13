@@ -19,7 +19,7 @@
   var BRL = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL" });
   var PCT = new Intl.NumberFormat("pt-BR", { style: "percent", maximumFractionDigits: 1 });
   var PLAN = { monthly: "Mensal", semiannual: "Semestral", annual: "Anual" };
-  var PROVIDER = { mp: "Mercado Pago (R$)", paddle: "Paddle (US$)" };
+  var PROVIDER = { mp: "Mercado Pago (R$)", asaas: "Asaas (R$)", paddle: "Paddle (US$)" };
   var DEVICE = { desktop: "Computador", mobile: "Celular", tablet: "Tablet", smarttv: "TV" };
   var REGION = (function () {
     try { return new Intl.DisplayNames(["pt-BR"], { type: "region" }); } catch (e) { return null; }
@@ -436,7 +436,7 @@
     $("mrrNote").innerHTML = "ARPA " + esc(BRL.format(pay.arpa_brl)) + " · churn no período " + esc(PCT.format(pay.churn_rate)) +
       " · checkouts abandonados " + esc(NF.format(pay.abandoned_checkouts)) +
       " · Nuvem: " + esc(NF.format(pay.cloud.enabled)) + " ativa(s), " + esc(fmtBytes(pay.cloud.bytes_month)) + " em " + esc(pay.cloud.month) +
-      ". MRR só em R$ (Mercado Pago); Paddle cobra em US$.";
+      ". MRR só em R$ (Mercado Pago e Asaas); Paddle cobra em US$.";
   }
 
   function fmtBytes(b) {

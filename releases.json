@@ -1,6 +1,6 @@
 {
-  "version": "0.1.10",
-  "url": "https://github.com/aldocaetanof/localvision-site/releases/download/v0.1.10/LocalVision-Setup-0.1.10.exe",
-  "sha256": "860aeb6a74be12fba82ae268f54d919fb32e1e0d493d40089fa957e306a69265",
-  "notes": "O painel Agente com Visão do Ao Vivo agora acompanha o evento mais recente das câmeras, e os eventos ao vivo mostram o texto real. Instalador não assinado: na tela azul do SmartScreen, Mais informações → Executar assim mesmo; confira o SHA256 acima."
+  "version": "0.1.11",
+  "url": "https://github.com/aldocaetanof/localvision-site/releases/download/v0.1.11/LocalVision-Setup-0.1.11.exe",
+  "sha256": "7746e6c8fcb50815a7a58cc0a06f196feec798a079020fa3c69470060c101bef",
+  "notes": "Assinatura pelo Asaas, com Pix, boleto ou cartão. Instalador não assinado: na tela azul do SmartScreen, Mais informações → Executar assim mesmo; confira o SHA256 acima."
 }
