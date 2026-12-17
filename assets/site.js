@@ -57,45 +57,9 @@
     // Em desenvolvimento (arquivo local ou relay Python em 127.0.0.1), envia ao
     // relay local; publicado, mantém o action do HTML (relay no Supabase).
     var host = window.location.hostname;
-    var local = window.location.protocol === "file:" || host === "127.0.0.1" || host === "localhost";
-    if (local) form.action = "http://127.0.0.1:9000/trial-interest";
-    // Cloudflare Turnstile (anti-bot): o relay exige o token quando tem
-    // TURNSTILE_SECRET. Sem chave no HTML (ou em dev local), o widget não sobe.
-    var sitekey = form.getAttribute("data-turnstile-sitekey") || "";
-    if (local || !/^0x[0-9A-Za-z_-]{10,}$/.test(sitekey)) return;
-    var actions = form.querySelector(".form-actions");
-    var box = document.createElement("div");
-    box.className = "cf-turnstile field-wide";
-    box.setAttribute("data-sitekey", sitekey);
-    box.setAttribute("data-language", (document.documentElement.lang || "auto").toLowerCase());
-    box.setAttribute("data-theme", "auto");
-    // Clique antes de o token existir: o envio fica pendente e segue sozinho
-    // quando a verificação termina (antes exigia um segundo clique).
-    var pending = false;
-    window.lvTurnstileDone = function () {
-      if (!pending) return;
-      pending = false;
-      form.submit(); // não dispara "submit" de novo; a validação já passou
-    };
-    box.setAttribute("data-callback", "lvTurnstileDone");
-    form.insertBefore(box, actions);
-    var s = document.createElement("script");
-    s.src = "https://challenges.cloudflare.com/turnstile/v0/api.js";
-    s.async = true;
-    s.defer = true;
-    document.head.appendChild(s);
-    form.addEventListener("submit", function (ev) {
-      var token = form.querySelector('[name="cf-turnstile-response"]');
-      if (token && token.value) return;
-      ev.preventDefault();
-      pending = true;
-      var note = form.querySelector(".form-note");
-      if (note) {
-        note.textContent = /^en/i.test(document.documentElement.lang)
-          ? "Finishing the security check… your request will be sent automatically."
-          : "Concluindo a verificação de segurança… o envio continua sozinho.";
-      }
-    });
+    if (window.location.protocol === "file:" || host === "127.0.0.1" || host === "localhost") {
+      form.action = "http://127.0.0.1:9000/trial-interest";
+    }
   }
 
   /* Demonstração interativa do Agente Vigilante */

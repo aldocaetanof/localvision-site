@@ -21,14 +21,14 @@
     swapLogos();
   }
 
-  // Bico branco da coruja some no fundo claro: variante com bico navy
-  // (gerada por scripts/make_logo.py).
+  // Símbolo branco some no fundo claro: usa a variante azul
+  // (copiada de assets/branding/logo-final por scripts/make_logo.py).
   function swapLogos() {
     var imgs = document.querySelectorAll('img[src*="logo-owl-refined"]');
     for (var i = 0; i < imgs.length; i++) {
       var src = imgs[i].getAttribute("src");
       var next = src.replace(/logo-owl-refined(-light)?\.png(\?[^"]*)?/,
-        theme === "light" ? "logo-owl-refined-light.png?v=20261012" : "logo-owl-refined.png?v=20260927-lens");
+        theme === "light" ? "logo-owl-refined-light.png?v=20261216-lente" : "logo-owl-refined.png?v=20261216-lente");
       if (next !== src) imgs[i].setAttribute("src", next);
     }
   }
