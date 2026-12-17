@@ -203,7 +203,7 @@ body::before {
 .btn-primary { background: linear-gradient(135deg, #378bea, #5caeff); box-shadow: 0 8px 24px rgba(43, 128, 226, .25); }
 .btn-primary:hover { background: linear-gradient(135deg, #51a4ff, #85c2ff); box-shadow: 0 12px 30px rgba(43, 128, 226, .36); }
 .btn-ghost { background: rgba(12, 24, 39, .7); border-color: rgba(146, 183, 224, .25); }
-.hero { position: relative; min-height: 630px; gap: 44px; padding-top: 88px; padding-bottom: 72px; isolation: isolate; }
+.hero { position: relative; min-height: 630px; gap: 44px; padding-top: 40px; padding-bottom: 72px; isolation: isolate; }
 .hero-copy { position: relative; z-index: 1; }
 main { overflow-x: clip; }
 .hero-orbit { position: absolute; border: 1px solid rgba(99, 171, 255, .13); border-radius: 50%; pointer-events: none; z-index: -1; }
@@ -780,7 +780,7 @@ summary::marker { color: var(--accent); }
 /* EN: título quebra em mais linhas; sem isso o card centralizado desce em relação ao texto */
 @media (min-width: 1025px) { html[lang="en"] .hero-card { align-self: start; margin-top: 66px; } }
 @media (max-width: 1024px) {
-  .hero { min-height: 0; grid-template-columns: 1fr; gap: 40px; padding-top: 60px; }
+  .hero { min-height: 0; grid-template-columns: 1fr; gap: 40px; padding-top: 32px; }
   .hero-card { max-width: 760px; width: 100%; margin: 0 auto; transform: none; }
   .section { padding-top: 76px; }
 }
@@ -796,7 +796,7 @@ summary::marker { color: var(--accent); }
   .nav .nav-cta { display: block; margin-top: 4px; padding: 10px 14px; border-radius: 10px; background: var(--accent); color: #fff; font-weight: 600; text-align: center; }
   .nav .nav-cta::after { display: none; }
   h1 { max-width: 16ch; font-size: clamp(36px, 11vw, 48px); }
-  .hero { padding: 44px 18px 50px; }
+  .hero { padding: 24px 18px 50px; }
   .hero-points { grid-template-columns: 1fr; }
   .hero-points li:last-child { grid-column: auto; }
   .strip-inner { gap: 20px 10px; }
