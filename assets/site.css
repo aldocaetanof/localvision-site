@@ -1110,3 +1110,18 @@ details.note p { margin: 10px 0 0; }
   summary { font-size: 15px; }
   details p { font-size: 14.5px; }
 }
+
+/* Seções em faixas: algumas ganham fundo de ponta a ponta para o olho perceber
+   onde uma seção termina e a próxima começa ao rolar. O ::before ocupa a
+   largura da tela (main já tem overflow-x: clip). */
+.section.band { position: relative; isolation: isolate; padding-bottom: 72px; margin-top: 72px; }
+.section.band::before { content: ""; position: absolute; z-index: -1; top: 0; bottom: 0; left: calc(50% - 50vw); right: calc(50% - 50vw); background: rgba(75, 159, 255, .045); border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle); }
+.section.band + .section { padding-top: 72px; }
+.section h2 { margin-bottom: 14px; }
+html[data-theme="light"] .section.band::before { background: #e4ecf7; border-color: #d3dfee; }
+html[data-theme="light"] .section.band .card,
+html[data-theme="light"] .section.band .steps li { background: #fff; }
+@media (max-width: 600px) {
+  .section.band { padding-top: 44px; padding-bottom: 48px; margin-top: 48px; }
+  .section.band + .section { padding-top: 48px; }
+}

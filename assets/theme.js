@@ -15,7 +15,9 @@
   function apply(t) {
     theme = t;
     root.setAttribute("data-theme", t);
-    root.style.colorScheme = t;
+    // "only light": sem isso o modo escuro automático do Chrome/Samsung no
+    // celular escurece a página à força e o botão sol/lua parece não fazer nada.
+    root.style.colorScheme = t === "light" ? "only light" : "dark";
     var meta = document.querySelector('meta[name="theme-color"]');
     if (meta) meta.setAttribute("content", COLORS[t]);
     swapLogos();
