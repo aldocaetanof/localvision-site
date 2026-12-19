@@ -1125,3 +1125,23 @@ html[data-theme="light"] .section.band .steps li { background: #fff; }
   .section.band { padding-top: 44px; padding-bottom: 48px; margin-top: 48px; }
   .section.band + .section { padding-top: 48px; }
 }
+
+/* Divisão das seções da home (reforço): rótulo de cada seção vira uma etiqueta,
+   seções sem faixa ganham uma linha divisória de ponta a ponta e as faixas
+   ficam mais marcadas. */
+.home .section > .kicker { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px 6px 10px; border-radius: 999px; background: rgba(75, 159, 255, .1); border: 1px solid rgba(75, 159, 255, .28); font-size: 12px; letter-spacing: .12em; }
+.home .section > .kicker::before { width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+.home .section > h2 { margin-top: 14px; }
+.home > .section:not(.band) { position: relative; padding-top: 72px; padding-bottom: 56px; }
+.home > .band + .section { padding-top: 72px; }
+.home > .section:not(.band):not(.strip + .section):not(.band + .section)::before { content: ""; position: absolute; top: 0; left: calc(50% - 50vw); right: calc(50% - 50vw); height: 1px; background: linear-gradient(90deg, transparent, var(--border) 15%, var(--border) 85%, transparent); }
+.home .section.band::before { background: rgba(75, 159, 255, .07); border-color: var(--border); }
+html[data-theme="light"] .home .section > .kicker { background: #e8f1fd; border-color: #c5d9f3; }
+html[data-theme="light"] .home .section.band::before { background: #dfe9f6; border-color: #cbd9eb; }
+@media (max-width: 600px) {
+  /* No celular o comparativo some: Planos vem logo após a faixa de Como funciona. */
+  .home > #planos::before { display: none; }
+  .home > .section:not(.band) { padding-top: 40px; padding-bottom: 36px; }
+  .home > .band + .section, .home > #planos { padding-top: 48px; }
+  .home .section > .kicker { font-size: 11px; }
+}
