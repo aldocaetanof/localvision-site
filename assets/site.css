@@ -113,7 +113,7 @@ th:nth-child(2) { color: var(--text-primary); }
 .field input, .field select, .field textarea { width: 100%; border: 1px solid var(--border); border-radius: 9px; background: rgba(5,14,25,.78); color: var(--text-primary); padding: 11px 12px; font: inherit; }
 .field textarea { min-height: 96px; resize: vertical; }
 .field input:focus, .field select:focus, .field textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
-.consent span { display: flex; align-items: flex-start; gap: 9px; }
+.consent > span { display: flex; align-items: flex-start; gap: 9px; }
 .consent input { width: auto; margin-top: 5px; accent-color: var(--accent); }
 .form-actions { grid-column: 1 / -1; display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
 .form-note { margin: 0; color: var(--text-secondary); font-size: 12px; max-width: 46ch; }
@@ -1078,4 +1078,35 @@ html[data-theme="light"] .stage-dot-crit { background: #dc2626; }
 @media (max-width: 600px) {
   .quiz-q label { flex: 1 1 100%; border-radius: 12px; }
   .quiz-actions .btn { flex: 1 1 100%; text-align: center; }
+}
+
+/* Landing enxuta no celular: menos rolagem, cards compactos e o que já
+   aparece em outro lugar (pontos do hero = faixa; comparativo) fica oculto. */
+details.note { margin-top: 18px; }
+details.note p { margin: 10px 0 0; }
+@media (max-width: 600px) {
+  /* !important: o quiz.js tira o hidden do #monte; no celular ele fica só no desktop. */
+  .hero .pill, .hero-points, #comparativo.section, #monte, .foot a[href="#comparativo"] { display: none !important; }
+  #recursos .feature-card:last-child { grid-column: 1 / -1; }
+  .lede { font-size: 17px; }
+  .section { padding-top: 48px; }
+  .section h2 { font-size: 26px; line-height: 1.15; }
+  .sub { font-size: 15px; margin-top: 6px; }
+  #recursos .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .feature-card { min-height: 0; padding: 14px; }
+  .feature-card h3 { font-size: 15px; line-height: 1.2; margin-bottom: 6px; }
+  .feature-card h3::before { display: none; }
+  .feature-card p { font-size: 13.5px; line-height: 1.4; }
+  .feature-index { display: none; }
+  .grid, .steps { gap: 10px; }
+  .card, .steps li { padding: 14px 16px; }
+  .card h3, .steps strong { font-size: 16px; }
+  .card p, .steps span { font-size: 14.5px; }
+  .audience-cards .plan { min-height: 0; }
+  .audience-cards .plan h3 { font-size: 19px; }
+  .plan .price { font-size: 26px; }
+  .plan ul { margin: 8px 0; }
+  details { padding: 12px 14px; margin-top: 8px; }
+  summary { font-size: 15px; }
+  details p { font-size: 14.5px; }
 }
