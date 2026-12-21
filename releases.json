@@ -1,6 +1,6 @@
 {
-  "version": "0.1.17",
-  "url": "https://github.com/aldocaetanof/localvision-site/releases/download/v0.1.17/LocalVision-Setup-0.1.17.exe",
-  "sha256": "00561d82cd89abd2029dc3adb9c73e1863dbeef9d67af77cf489c697a5978676",
-  "notes": "Os botões de ativação e de recuperação de senha agora dizem o que falta em vez de não fazer nada. Instalador não assinado: na tela azul do SmartScreen, Mais informações → Executar assim mesmo; confira o SHA256 acima."
+  "version": "0.1.19",
+  "url": "https://github.com/aldocaetanof/localvision-site/releases/download/v0.1.19/LocalVision-Setup-0.1.19.exe",
+  "sha256": "7f173dcc22696e03704e593d710404069d1dffa37ffc083137234bdf35b88321",
+  "notes": "Usuários com perfis, relatório de acessos, plano Condomínio / Empresa e conta reconhecida ao reinstalar. Instalador não assinado: na tela azul do SmartScreen, Mais informações → Executar assim mesmo; confira o SHA256 acima."
 }

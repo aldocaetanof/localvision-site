@@ -18,7 +18,8 @@
   var NF = new Intl.NumberFormat("pt-BR");
   var BRL = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL" });
   var PCT = new Intl.NumberFormat("pt-BR", { style: "percent", maximumFractionDigits: 1 });
-  var PLAN = { monthly: "Mensal", semiannual: "Semestral", annual: "Anual" };
+  var PLAN = { monthly: "Mensal", semiannual: "Semestral", annual: "Anual",
+    business_monthly: "Empresa mensal", business_annual: "Empresa anual" };
   var PROVIDER = { mp: "Mercado Pago (R$)", asaas: "Asaas (R$)", paddle: "Paddle (US$)" };
   var DEVICE = { desktop: "Computador", mobile: "Celular", tablet: "Tablet", smarttv: "TV" };
   var REGION = (function () {

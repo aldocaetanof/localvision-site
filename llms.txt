@@ -9,7 +9,7 @@ Fatos principais:
 - Recursos: detecção de pessoas e cães (YOLO), zonas desenhadas na imagem, reconhecimento facial local, leitura de placas com busca no histórico, Agente Vigilante (rosto oculto, aproximação suspeita), gravação contínua com retenção configurável, histórico de eventos com foto, alertas com foto ou clipe no Telegram, perfil de morador só para visualização.
 - Acesso fora de casa: endereço fixo da instalação com login e senha, incluído no plano; funciona no 4G e com CGNAT.
 - Privacidade: vídeo contínuo, gravações e base de rostos ficam no computador. Só saem se o usuário ativar integrações (Telegram, backup na nuvem, análise externa opcional).
-- Preço: R$ 39,90/mês, R$ 199/semestre ou R$ 359/ano (equivale a R$ 29,92/mês), por instalação, com quantas câmeras o computador aguentar. Cancelamento a qualquer momento. Teste grátis de 14 dias, sem cartão.
+- Preço: plano Casa R$ 39,90/mês ou R$ 359/ano (equivale a R$ 29,92/mês); plano Condomínio / Empresa R$ 99,90/mês ou R$ 899/ano, com usuários ilimitados por perfil (síndico, porteiro, morador), relatório de acessos por placa e rosto, vários locais (preço por local), suporte prioritário e nota no CNPJ. Câmeras ilimitadas em todos os planos: o limite é o que o computador aguenta. Cancelamento a qualquer momento. Teste grátis de 14 dias, sem cartão.
 - Backup anti-roubo (opcional): foto e clipe dos alertas guardados na nuvem por 7 dias (R$ 19,90/mês), 30 dias (R$ 34,90/mês) ou 90 dias (R$ 69,90/mês).
 - Instalação: Microsoft Store (https://apps.microsoft.com/detail/9NK3BG8HC0Q7) ou instalador .exe para Windows 10/11 (64 bits).
 - Central pronta: mini PC configurado com instalação, sob consulta.

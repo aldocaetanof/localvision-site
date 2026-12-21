@@ -767,6 +767,7 @@ summary::marker { color: var(--accent); }
 .audience-cards .plan { min-height: 310px; display: flex; flex-direction: column; }
 .audience-cards .plan h3 { font-size: 24px; line-height: 1.16; letter-spacing: -.03em; }
 .audience-cards .plan .btn { margin-top: auto; align-self: flex-start; }
+.audience-cards .plan:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .audience-label { margin: 0 0 12px !important; color: #70b7ff !important; font: 700 12px var(--font-mono); letter-spacing: .12em; text-transform: uppercase; }
 .cta { padding-top: 110px; padding-bottom: 88px; }
 .cta-box { position: relative; overflow: hidden; border-color: rgba(94,174,255,.52); background: radial-gradient(600px 250px at 50% 0, rgba(62,137,222,.22), transparent 65%), linear-gradient(145deg, #102943, #0b1a2c); box-shadow: 0 28px 60px rgba(0,0,0,.25), inset 0 1px rgba(255,255,255,.06); }
