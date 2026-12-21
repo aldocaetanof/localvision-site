@@ -1145,3 +1145,15 @@ html[data-theme="light"] .home .section.band::before { background: #dfe9f6; bord
   .home > .band + .section, .home > #planos { padding-top: 48px; }
   .home .section > .kicker { font-size: 11px; }
 }
+
+/* Botão "Baixar na Microsoft Store" (badge oficial) + instalador .exe como alternativa. */
+.download-choices { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 18px; margin: 18px 0 8px; }
+.store-badge { display: inline-flex; line-height: 0; border-radius: 6px; transition: transform .18s ease; }
+.store-badge:hover { transform: translateY(-2px); }
+.store-badge:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.store-badge img { height: 57px; width: auto; }
+.store-badge .badge-on-light { display: none; }
+html[data-theme="light"] .store-badge .badge-on-dark { display: none; }
+html[data-theme="light"] .store-badge .badge-on-light { display: block; }
+.download-note { color: var(--text-secondary); font-size: 14px; margin-top: 6px; }
+@media (max-width: 520px) { .download-choices { flex-direction: column; align-items: stretch; } .store-badge { justify-content: center; } .download-choices .btn { text-align: center; } }

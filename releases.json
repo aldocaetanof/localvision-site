@@ -1,6 +1,6 @@
 {
-  "version": "0.1.12",
-  "url": "https://github.com/aldocaetanof/localvision-site/releases/download/v0.1.12/LocalVision-Setup-0.1.12.exe",
-  "sha256": "3c38b283d110844c432cbf1ddca10ba0c6898d54cafdffc04438b87c5c6fa27d",
-  "notes": "Nova logo Local Vision (lente com casa) no programa, no atalho e no painel. Instalador não assinado: na tela azul do SmartScreen, Mais informações → Executar assim mesmo; confira o SHA256 acima."
+  "version": "0.1.17",
+  "url": "https://github.com/aldocaetanof/localvision-site/releases/download/v0.1.17/LocalVision-Setup-0.1.17.exe",
+  "sha256": "00561d82cd89abd2029dc3adb9c73e1863dbeef9d67af77cf489c697a5978676",
+  "notes": "Os botões de ativação e de recuperação de senha agora dizem o que falta em vez de não fazer nada. Instalador não assinado: na tela azul do SmartScreen, Mais informações → Executar assim mesmo; confira o SHA256 acima."
 }

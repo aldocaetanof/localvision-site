@@ -11,6 +11,7 @@ Fatos principais:
 - Privacidade: vídeo contínuo, gravações e base de rostos ficam no computador. Só saem se o usuário ativar integrações (Telegram, backup na nuvem, análise externa opcional).
 - Preço: R$ 39,90/mês, R$ 199/semestre ou R$ 359/ano (equivale a R$ 29,92/mês), por instalação, com quantas câmeras o computador aguentar. Cancelamento a qualquer momento. Teste grátis de 14 dias, sem cartão.
 - Backup anti-roubo (opcional): foto e clipe dos alertas guardados na nuvem por 7 dias (R$ 19,90/mês), 30 dias (R$ 34,90/mês) ou 90 dias (R$ 69,90/mês).
+- Instalação: Microsoft Store (https://apps.microsoft.com/detail/9NK3BG8HC0Q7) ou instalador .exe para Windows 10/11 (64 bits).
 - Central pronta: mini PC configurado com instalação, sob consulta.
 - Limites: não é alarme monitorado (não tem central humana 24 h, sirene nem sensores de porta). A detecção por IA pode errar e alertas dependem de energia, internet e do computador ligado.
 
