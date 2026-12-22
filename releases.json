@@ -1,6 +1,6 @@
 {
-  "version": "0.1.19",
-  "url": "https://github.com/aldocaetanof/localvision-site/releases/download/v0.1.19/LocalVision-Setup-0.1.19.exe",
-  "sha256": "7f173dcc22696e03704e593d710404069d1dffa37ffc083137234bdf35b88321",
-  "notes": "Usuários com perfis, relatório de acessos, plano Condomínio / Empresa e conta reconhecida ao reinstalar. Instalador não assinado: na tela azul do SmartScreen, Mais informações → Executar assim mesmo; confira o SHA256 acima."
+  "version": "0.1.20",
+  "url": "https://github.com/aldocaetanof/localvision-site/releases/download/v0.1.20/LocalVision-Setup-0.1.20.exe",
+  "sha256": "8ee484be698504dfa6ed73913f89dc839e03cd77d7ec79fa4df92fb62269daa1",
+  "notes": "Correções de segurança, e carros cadastrados voltam a aparecer com o nome. Instalador não assinado: na tela azul do SmartScreen, Mais informações → Executar assim mesmo; confira o SHA256 acima."
 }
