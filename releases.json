@@ -1,6 +1,6 @@
 {
-  "version": "0.1.21",
-  "url": "https://github.com/aldocaetanof/localvision-site/releases/download/v0.1.21/LocalVision-Setup-0.1.21.exe",
-  "sha256": "84af594cd94cfeda6919706ee58f6449623c05f568c4166b39a7a0af09f54d45",
-  "notes": "Aba Assinatura corrigida, opção de lembrar o login e menu lateral mais simples. Instalador não assinado: na tela azul do SmartScreen, Mais informações → Executar assim mesmo; confira o SHA256 acima."
+  "version": "0.1.22",
+  "url": "https://github.com/aldocaetanof/localvision-site/releases/download/v0.1.22/LocalVision-Setup-0.1.22.exe",
+  "sha256": "1f882ffc04c2846da6997bac93cf149b795969d601f4b9ecbf3bb7871209fd89",
+  "notes": "Painel de eventos que minimiza, ícone nos eventos sem foto, opção de lembrar o login e menu mais simples. Instalador não assinado: na tela azul do SmartScreen, Mais informações → Executar assim mesmo; confira o SHA256 acima."
 }
