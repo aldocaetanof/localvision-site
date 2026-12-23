@@ -1140,8 +1140,6 @@ html[data-theme="light"] .section.band .steps li { background: #fff; }
 html[data-theme="light"] .home .section > .kicker { background: #e8f1fd; border-color: #c5d9f3; }
 html[data-theme="light"] .home .section.band::before { background: #dfe9f6; border-color: #cbd9eb; }
 @media (max-width: 600px) {
-  /* No celular o comparativo some: Planos vem logo após a faixa de Como funciona. */
-  .home > #planos::before { display: none; }
   .home > .section:not(.band) { padding-top: 40px; padding-bottom: 36px; }
   .home > .band + .section, .home > #planos { padding-top: 48px; }
   .home .section > .kicker { font-size: 11px; }
@@ -1158,3 +1156,20 @@ html[data-theme="light"] .store-badge .badge-on-dark { display: none; }
 html[data-theme="light"] .store-badge .badge-on-light { display: block; }
 .download-note { color: var(--text-secondary); font-size: 14px; margin-top: 6px; }
 @media (max-width: 520px) { .download-choices { flex-direction: column; align-items: stretch; } .store-badge { justify-content: center; } .download-choices .btn { text-align: center; } }
+
+/* Vídeo para condomínios e empresas (seção #video da home). */
+.promo-video { position: relative; max-width: 960px; margin: 22px auto 0; aspect-ratio: 16 / 9; overflow: hidden; border: 1px solid var(--border); border-radius: var(--r-lg); background: #07090d; }
+.promo-video video { display: block; width: 100%; height: 100%; }
+.promo-play { position: absolute; inset: 0; width: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; border: 0; padding: 0; background: rgba(7, 12, 22, .45); color: #fff; font: 600 16px/1.2 var(--font-sans); cursor: pointer; transition: background .18s ease; }
+.promo-play[hidden] { display: none; }
+.promo-play:hover { background: rgba(7, 12, 22, .3); }
+.promo-play:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
+.promo-play-icon { display: grid; place-items: center; width: 76px; height: 76px; border-radius: 50%; background: #2f74e0; }
+.promo-play-icon svg { margin-left: 4px; }
+.promo-play-label { padding: 7px 14px; border-radius: 999px; background: rgba(7, 12, 22, .85); }
+#video { scroll-margin-top: 28px; }
+#video .cta-row { justify-content: center; margin: 22px 0 0; }
+@media (max-width: 600px) {
+  .promo-play { gap: 10px; font-size: 14px; }
+  .promo-play-icon { width: 60px; height: 60px; }
+}
