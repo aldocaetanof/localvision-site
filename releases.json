@@ -1,6 +1,6 @@
 {
-  "version": "0.1.22",
-  "url": "https://github.com/aldocaetanof/localvision-site/releases/download/v0.1.22/LocalVision-Setup-0.1.22.exe",
-  "sha256": "1f882ffc04c2846da6997bac93cf149b795969d601f4b9ecbf3bb7871209fd89",
-  "notes": "Painel de eventos que minimiza, ícone nos eventos sem foto, opção de lembrar o login e menu mais simples. Instalador não assinado: na tela azul do SmartScreen, Mais informações → Executar assim mesmo; confira o SHA256 acima."
+  "version": "0.1.23",
+  "url": "https://github.com/aldocaetanof/localvision-site/releases/download/v0.1.23/LocalVision-Setup-0.1.23.exe",
+  "sha256": "5be36220f220902e1893e2296d13b8990f99fa2d8c313582115825311eb63766",
+  "notes": "Corrige a tela preta no Ao vivo e as gravações: agora elas tocam em qualquer PC, sem instalar nada a mais. Instalador não assinado: na tela azul do SmartScreen, Mais informações → Executar assim mesmo; confira o SHA256 acima."
 }
