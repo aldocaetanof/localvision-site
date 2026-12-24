@@ -1,8 +1,8 @@
 {
-  "version": "0.1.23",
+  "version": "0.1.24",
   "store_version": "0.1.22",
   "url": "https://localvision.com.br/instalar.html",
-  "installer_url": "https://github.com/aldocaetanof/localvision-site/releases/download/v0.1.23/LocalVision-Setup-0.1.23.exe",
-  "sha256": "5be36220f220902e1893e2296d13b8990f99fa2d8c313582115825311eb63766",
-  "notes": "Instalou pela Microsoft Store? Atualize por ela e não use o instalador .exe. Corrige a tela preta no Ao vivo e as gravações: agora elas tocam em qualquer PC, sem instalar nada a mais. Instalador não assinado: na tela azul do SmartScreen, Mais informações → Executar assim mesmo; confira o SHA256 acima."
+  "installer_url": "https://github.com/aldocaetanof/localvision-site/releases/download/v0.1.24/LocalVision-Setup-0.1.24.exe",
+  "sha256": "a7de5f1901cf3d9942514c13cf527996ff1d346ee397da2740b471567a82771c",
+  "notes": "Instalou pela Microsoft Store? Atualize por ela e não use o instalador .exe. Até 37% menos uso de processador (CPU) mantendo a mesma qualidade de imagem, gravações e detecção de rostos, além de resposta mais rápida com várias câmeras. Instalador não assinado: na tela azul do SmartScreen, Mais informações → Executar assim mesmo; confira o SHA256 acima."
 }
