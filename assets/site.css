@@ -1140,6 +1140,8 @@ html[data-theme="light"] .section.band .steps li { background: #fff; }
 html[data-theme="light"] .home .section > .kicker { background: #e8f1fd; border-color: #c5d9f3; }
 html[data-theme="light"] .home .section.band::before { background: #dfe9f6; border-color: #cbd9eb; }
 @media (max-width: 600px) {
+  /* No celular o comparativo some: Planos vem logo após a faixa de Como funciona. */
+  .home > #planos::before { display: none; }
   .home > .section:not(.band) { padding-top: 40px; padding-bottom: 36px; }
   .home > .band + .section, .home > #planos { padding-top: 48px; }
   .home .section > .kicker { font-size: 11px; }
