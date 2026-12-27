@@ -43,7 +43,7 @@
   <main id="conteudo" class="wrap legal">
     <p class="kicker">Privacidade</p>
     <h1>Política de privacidade</h1>
-    <p class="legal-updated">Última atualização: 21 de dezembro de 2026</p>
+    <p class="legal-updated">Última atualização: 27 de dezembro de 2026</p>
 
     <p class="legal-lede">O Local Vision foi desenhado para que o vídeo das suas câmeras fique no seu computador. Esta política explica os poucos dados pessoais que chegam até nós — pelo site, pelo pedido de trial, pela ativação do aplicativo e pela assinatura — e o que fazemos com eles, conforme a Lei Geral de Proteção de Dados (Lei nº 13.709/2018, “LGPD”).</p>
 
@@ -92,7 +92,7 @@
       <h3>Nuvem (serviço opcional contratado)</h3>
       <p>Quando a Nuvem está ativa na sua instalação, recebemos a <strong>foto e o clipe curto de cada alerta</strong>, com data e hora, nome da câmera e a mensagem do alerta, além do volume enviado no mês. Para a sua instalação falar com a Nuvem, guardamos apenas o hash de uma credencial aleatória dela. Para o acesso pelo site, guardamos o código enviado ao seu e-mail (em forma de hash) até ser usado ou expirar. Vídeo contínuo, gravações e a base de rostos continuam só no seu computador.</p>
       <h3>Estatísticas anônimas de uso (opcional)</h3>
-      <p>Só se você ligar a opção "Compartilhar estatísticas anônimas de uso" (no cadastro ou em Configurações → Aplicativo → Privacidade; vem <strong>desligada</strong>), o aplicativo envia uma vez por dia contagens e características da instalação: versão, tipo de instalação, sistema operacional, uso de GPU, número de câmeras e de câmeras on-line, quantas câmeras usam cada função de detecção, número de alertas nas últimas 24 horas, número de rostos cadastrados e de usuários visualizadores, se Telegram, Nuvem, acesso remoto e análise por IA estão ligados e há quantas horas o aplicativo está aberto. O envio é identificado só pelo identificador aleatório da instalação. <strong>Nunca</strong> inclui imagens, nomes de câmeras ou de pessoas, placas, endereços, senhas, texto dos alertas ou e-mail. O aplicativo mostra o conteúdo exato antes de você decidir, e desligar a opção interrompe o envio na hora.</p>
+      <p>Só se você ligar a opção "Compartilhar estatísticas anônimas de uso" (no cadastro ou em Configurações → Aplicativo → Privacidade; vem <strong>desligada</strong>), o aplicativo envia uma vez por dia contagens e características da instalação: versão, tipo de instalação, sistema operacional, uso de GPU, número de câmeras e de câmeras on-line, quantas câmeras usam cada função de detecção, número de alertas nas últimas 24 horas, número de rostos cadastrados e de usuários visualizadores, se Telegram, Nuvem e acesso remoto estão ligados, qual opção de análise por IA está em uso e há quantas horas o aplicativo está aberto. O envio é identificado só pelo identificador aleatório da instalação. <strong>Nunca</strong> inclui imagens, nomes de câmeras ou de pessoas, placas, endereços, senhas, texto dos alertas ou e-mail. O aplicativo mostra o conteúdo exato antes de você decidir, e desligar a opção interrompe o envio na hora.</p>
       <h3>Contato por e-mail</h3>
       <p>O conteúdo das mensagens que você nos enviar e o endereço de e-mail usado.</p>
       <h3>Dados técnicos de acesso</h3>
@@ -133,12 +133,26 @@
 
     <section id="integracoes">
       <h2>6. Integrações que você ativa no app</h2>
-      <p>Algumas funções opcionais enviam dados a serviços externos escolhidos por você, com as suas próprias credenciais:</p>
+      <p>Algumas funções opcionais enviam dados a serviços externos escolhidos por você, com as suas próprias credenciais. Os envios desta seção, exceto os da Nuvem, vão diretamente do seu computador para o serviço, sem passar por nós, e seguem a política de privacidade de cada fornecedor, que pode tratar os dados fora do Brasil. Você pode desativá-los a qualquer momento nas configurações do aplicativo.</p>
+      <p>Os itens marcados com <strong>“após a 0.1.24”</strong> descrevem funções que não existem na versão 0.1.24 do aplicativo nem nas anteriores. Eles só valem para quem instalar uma versão mais nova que as inclua.</p>
+      <h3>Telegram</h3>
       <ul>
-        <li><strong>Telegram</strong> — quando ativado, a foto e o texto de cada alerta são enviados ao bot e ao chat que você configurar;</li>
-        <li><strong>análise externa de imagem</strong> — quando configurada, uma imagem do evento pode ser enviada ao serviço escolhido para análise.</li>
+        <li><strong>Alertas:</strong> quando ativados, a foto, o texto e, com a opção “Clipe” (o padrão), um vídeo curto de cada alerta são enviados ao bot e ao chat que você configurar. O texto pode trazer o nome da câmera, a placa e os dados do veículo cadastrado, como o nome do proprietário.</li>
+        <li><strong>Botão “Alarme falso”</strong> (após a 0.1.24)<strong>:</strong> com os alertas ligados, o aplicativo consulta o Telegram para saber se alguém tocou no botão. Só valem toques do chat configurado. O toque marca o evento no histórico, e o primeiro nome (ou o nome de usuário) de quem tocou aparece no registro de atividades do aplicativo, no seu computador. Nessa consulta, o aplicativo também recebe as outras mensagens enviadas ao bot, mas não guarda o texto delas no histórico.</li>
+        <li><strong>Perguntas ao histórico</strong> (após a 0.1.24)<strong>:</strong> vêm <strong>desligadas</strong>. Se o administrador ligar, qualquer participante do chat configurado pode perguntar ao bot o que as câmeras registraram. A pergunta, a resposta e até 4 fotos do histórico passam pelo Telegram e ficam na conversa. No seu computador, as últimas perguntas ficam só na memória, para entender a continuação da conversa, e não são gravadas no histórico.</li>
       </ul>
-      <p>Esses envios vão diretamente do seu computador para o serviço, sem passar por nós, e seguem as políticas de privacidade de cada fornecedor. Você pode desativá-los a qualquer momento nas configurações do aplicativo.</p>
+      <h3>Análise de imagem por IA na internet</h3>
+      <p>Só funciona se você escolher um provedor e informar a sua própria chave. Na versão 0.1.24, o provedor disponível é o Google (Gemini). Após a 0.1.24, também será possível escolher OpenAI, Anthropic (Claude), xAI (Grok), Mistral ou OpenRouter, que repassa o pedido à empresa responsável pelo modelo escolhido. O provedor recebe:</p>
+      <ul>
+        <li><strong>Análise da área vigiada e descrição dos eventos:</strong> a foto da cena e, após a 0.1.24, também recortes ampliados das pessoas, com instruções de análise e o horário;</li>
+        <li><strong>Resumo do incidente</strong> (após a 0.1.24)<strong>:</strong> até 4 fotos de uma mesma visita, com o horário, o tipo e a descrição dos eventos. O aplicativo não inclui no texto os nomes, as placas nem o nome da câmera cadastrados;</li>
+        <li><strong>Regras de alerta escritas por você</strong> (após a 0.1.24)<strong>:</strong> quando a regra depende da leitura da cena, a foto da câmera, um recorte do que chamou atenção e o texto da regra. Isso pode se repetir enquanto a regra estiver ligada e também acontece quando você pede para conferir a regra em uma foto do histórico. Regras que só procuram pessoas, veículos, animais ou alguns objetos comuns são conferidas no seu computador.</li>
+      </ul>
+      <p><strong>Pessoas e veículos cadastrados</strong> (após a 0.1.24)<strong>:</strong> quando o aplicativo reconhece alguém cadastrado, deixa de enviar as fotos daquela cena ao provedor na internet. Essa proteção depende do reconhecimento: uma pessoa cadastrada pode aparecer em fotos enviadas antes de ser reconhecida, se estiver de costas, longe ou em uma câmera sem reconhecimento facial, e um veículo cadastrado pode aparecer ao fundo. Na versão 0.1.24, fotos de eventos com pessoas cadastradas também podem ser enviadas para descrição.</p>
+      <p>Cada provedor decide por quanto tempo guarda as imagens e se pode usá-las para melhorar os próprios serviços, conforme o contrato e as opções da sua conta. Confira essas condições antes de ativar.</p>
+      <h3>IA no seu computador e download de modelos</h3>
+      <p>O Agente Vigilante, a busca por descrição e a tela Perguntar (as duas últimas, após a 0.1.24) funcionam no seu computador: as fotos e as perguntas feitas no aplicativo não são enviadas a um provedor de IA. Para usar o Agente Vigilante ou a busca, o aplicativo baixa os arquivos do modelo: dos servidores do Hugging Face na versão 0.1.24 e dos servidores do Google após a 0.1.24. Quem já usava o Agente Vigilante recebe o modelo novo automaticamente. Como em qualquer download, o servidor recebe o endereço IP da sua conexão e dados técnicos do pedido. Nenhuma imagem, pergunta ou dado das câmeras é enviado nesse download.</p>
+      <p>Se você usar o Ollama, as imagens vão para o servidor Ollama que você configurar, normalmente no seu próprio computador. Modelos do Ollama com “cloud” no nome funcionam nos servidores dele: nesse caso, as fotos saem do seu computador e podem incluir pessoas cadastradas.</p>
       <h3>Nuvem</h3>
       <p>Com a Nuvem contratada, o aplicativo envia a foto e o clipe de cada alerta para o armazenamento da Cloudflare, por um endereço temporário que nós emitimos; o arquivo não passa pelos nossos servidores. Você vê esses alertas em <a href="nuvem.html">localvision.com.br/nuvem.html</a>, entrando com um código enviado ao e-mail cadastrado, e pode apagar qualquer um deles por lá. O envio pode ser desligado no aplicativo, e cancelar a Nuvem interrompe novos envios.</p>
     </section>
