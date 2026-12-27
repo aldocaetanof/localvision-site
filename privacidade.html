@@ -77,7 +77,7 @@
         <li>endereços, usuários e senhas das suas câmeras;</li>
         <li>as senhas das contas que o administrador cria no aplicativo (síndico, porteiro, morador e outros). A senha do dono da instalação é a exceção, explicada na seção 3.</li>
       </ul>
-      <p>Esses dados ficam no computador onde o Local Vision está instalado, sob controle de quem o administra. A exceção são as integrações que você mesmo ativar, o serviço opcional Nuvem (seção 6) e as estatísticas anônimas de uso, se você ligar (seção 3).</p>
+      <p>Esses dados ficam no computador onde o Local Vision está instalado, sob controle de quem o administra. A exceção são as integrações que você mesmo ativar, o serviço opcional Nuvem e o acesso remoto (seção 6) e as estatísticas anônimas de uso, se você ligar (seção 3).</p>
     </section>
 
     <section id="dados">
@@ -124,7 +124,7 @@
         <li><strong>Mercado Pago</strong> — processamento das assinaturas e pagamentos;</li>
         <li><strong>Hostinger</strong> — e-mail, usado para enviar o código de confirmação e as nossas respostas;</li>
         <li><strong>Supabase</strong> — banco de dados e serviço de licenças, com servidores nos Estados Unidos;</li>
-        <li><strong>Cloudflare</strong> — armazenamento das fotos e clipes da Nuvem (R2), fora do Brasil, quando o serviço está contratado;</li>
+        <li><strong>Cloudflare</strong> — armazenamento das fotos e clipes da Nuvem (R2), fora do Brasil, quando o serviço está contratado, e conexão do acesso remoto, quando ligado (seção 6);</li>
         <li><strong>GitHub (Microsoft)</strong> — hospedagem do site e do instalador;</li>
         <li><strong>Google Fonts</strong> — as fontes do site são carregadas dos servidores do Google, que recebem o endereço IP do seu navegador ao exibir a página.</li>
       </ul>
@@ -133,7 +133,7 @@
 
     <section id="integracoes">
       <h2>6. Integrações que você ativa no app</h2>
-      <p>Algumas funções opcionais enviam dados a serviços externos escolhidos por você, com as suas próprias credenciais. Os envios desta seção, exceto os da Nuvem, vão diretamente do seu computador para o serviço, sem passar por nós, e seguem a política de privacidade de cada fornecedor, que pode tratar os dados fora do Brasil. Você pode desativá-los a qualquer momento nas configurações do aplicativo.</p>
+      <p>Algumas funções opcionais enviam dados a serviços externos escolhidos por você, com as suas próprias credenciais. Os envios desta seção, exceto os da Nuvem e do acesso remoto, explicados no fim, vão diretamente do seu computador para o serviço, sem passar por nós, e seguem a política de privacidade de cada fornecedor, que pode tratar os dados fora do Brasil. Você pode desativá-los a qualquer momento nas configurações do aplicativo.</p>
       <p>Os itens marcados com <strong>“após a 0.1.24”</strong> descrevem funções que não existem na versão 0.1.24 do aplicativo nem nas anteriores. Eles só valem para quem instalar uma versão mais nova que as inclua.</p>
       <h3>Telegram</h3>
       <ul>
@@ -155,6 +155,10 @@
       <p>Se você usar o Ollama, as imagens vão para o servidor Ollama que você configurar, normalmente no seu próprio computador. Modelos do Ollama com “cloud” no nome funcionam nos servidores dele: nesse caso, as fotos saem do seu computador e podem incluir pessoas cadastradas.</p>
       <h3>Nuvem</h3>
       <p>Com a Nuvem contratada, o aplicativo envia a foto e o clipe de cada alerta para o armazenamento da Cloudflare, por um endereço temporário que nós emitimos; o arquivo não passa pelos nossos servidores. Você vê esses alertas em <a href="nuvem.html">localvision.com.br/nuvem.html</a>, entrando com um código enviado ao e-mail cadastrado, e pode apagar qualquer um deles por lá. O envio pode ser desligado no aplicativo, e cancelar a Nuvem interrompe novos envios.</p>
+      <h3>Acesso remoto</h3>
+      <p>Para abrir o Local Vision fora de casa sem mexer no roteador, o acesso remoto usa um túnel da <strong>Cloudflare</strong>. Enquanto ele está ligado, tudo o que você vê ou envia pelo endereço remoto passa pelos servidores dela, que podem ficar fora do Brasil: as telas, o login e a senha, o histórico, as fotos e as gravações que você abrir e, em alguns casos, o vídeo ao vivo. A conexão é criptografada, mas a Cloudflare a recebe e a repassa ao seu computador, por isso tem acesso técnico ao conteúdo durante a passagem. Ela também recebe o endereço IP de quem acessa. Nós não recebemos esse conteúdo.</p>
+      <p>Sem a Nuvem, o túnel só funciona depois que o administrador o liga em Credenciais, com um endereço temporário. Com a Nuvem contratada, o acesso remoto vem ligado, depende do componente da Cloudflare instalado no aplicativo e usa um endereço fixo, que guardamos junto com o identificador da sua instalação. Nos dois casos, o administrador pode desligá-lo no aplicativo.</p>
+      <p>Para o vídeo ao vivo encontrar o caminho entre o seu aparelho e o computador, o aplicativo e o navegador consultam servidores do Google, que recebem o endereço IP, mas não o vídeo. Com a Nuvem, se a conexão direta não for possível, o vídeo criptografado pode ser retransmitido pela Cloudflare.</p>
     </section>
 
     <section id="retencao">
