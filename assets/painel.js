@@ -336,7 +336,7 @@
   var DIST = { installer: "Instalador", msix: "Microsoft Store", docker: "Docker", source: "Código-fonte" };
   var TELEGRAM = { off: "Telegram desligado", photo: "Telegram: foto", clip: "Telegram: clipe" };
   var LIVE = { go2rtc: "Ao vivo por repasse (go2rtc)", aiortc: "Ao vivo anotado (aiortc)" };
-  var VLM = { none: "Sem IA de vigilância", gemini: "IA: Gemini", ollama: "IA: Ollama (local)", mobileclip2: "IA: MobileCLIP2 (local)" };
+  var VLM = { none: "Sem IA de vigilância", gemini: "IA: Gemini", openai: "IA: OpenAI", anthropic: "IA: Claude", xai: "IA: Grok", mistral: "IA: Mistral", openrouter: "IA: OpenRouter", ollama: "IA: Ollama (local)", mobileclip2: "IA: Agente Vigilante (local)" };
   function labeled(pairs, map) {
     return (pairs || []).map(function (p) { return [map[p[0]] || p[0], p[1]]; });
   }
