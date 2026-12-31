@@ -175,9 +175,9 @@
             </div>
 
             <div class="mock-grid" id="mockGrid">
-              <div class="mock-cam active-cam cam-crit" data-cam-id="1" title="Câmera 1: Portão — Pessoa desconhecida ocultando o rosto">
+              <div class="mock-cam active-cam cam-crit" data-cam-id="1" title="Câmera 1: Portão — Pessoa desconhecida mexendo na porta">
                 <span class="mock-cam-tag tag-crit"><span class="tag-crit-dot" aria-hidden="true"></span>PERIGO</span>
-                <video class="mock-cam-video" autoplay loop muted playsinline preload="auto" src="assets/videos/pessoa_mascarada_processada.webm"></video>
+                <video class="mock-cam-video" autoplay loop muted playsinline preload="auto" src="assets/videos/pessoa_mascarada_processada.webm?v=20261230"></video>
                 <span class="mock-cam-badge">PORTÃO</span>
               </div>
               <div class="mock-cam" data-cam-id="2" title="Câmera 2: Acesso — Leitura automática de placa">
@@ -208,8 +208,8 @@
 
               <div class="agent-narration agent-state-warn" id="agentState">
                 <span class="agent-verdict" id="agentVerdict">ATENÇÃO NECESSÁRIA</span>
-                <p class="agent-text" id="agentText">Pessoa com o rosto oculto aproximando-se do perímetro.</p>
-                <p class="agent-meta-line"><span id="agentMetaDetect">Rosto oculto + aproximação</span> · <span id="agentMetaZone">82%</span> · <span id="agentMetaAction">Local · 43 ms · imagem privada</span></p>
+                <p class="agent-text" id="agentText">Pessoa de capuz mexendo na porta.</p>
+                <p class="agent-meta-line"><span id="agentMetaDetect">Pessoa + porta</span> · <span id="agentMetaZone">82%</span> · <span id="agentMetaAction">Local · 43 ms · imagem privada</span></p>
               </div>
 
               <div class="agent-controls" aria-hidden="true">
@@ -224,7 +224,7 @@
           <aside class="app-events" aria-label="Eventos ao vivo">
             <div class="app-events-head"><span class="app-events-dot" aria-hidden="true"></span>Eventos ao vivo</div>
             <ul>
-              <li class="evt-crit"><img src="assets/hero/evt-portao.webp" width="64" height="36" alt="" /><span><strong>Rosto oculto no Portão</strong><em class="evt-pill crit">Crítico</em></span><time>02:14</time></li>
+              <li class="evt-crit"><img src="assets/hero/evt-portao.webp?v=20261230" width="64" height="36" alt="" /><span><strong>Pessoa mexendo na porta</strong><em class="evt-pill crit">Crítico</em></span><time>02:14</time></li>
               <li><img src="assets/hero/evt-acesso.webp" width="64" height="36" alt="" /><span><strong>Placa ABC-1234 no Acesso</strong><em class="evt-pill info">Placa</em></span><time>02:09</time></li>
               <li><img src="assets/hero/evt-cozinha.webp" width="64" height="36" alt="" /><span><strong>Pet na zona Lixeira</strong><em class="evt-pill warn">Atenção</em></span><time>01:52</time></li>
               <li><img src="assets/hero/evt-corredor.webp" width="64" height="36" alt="" /><span><strong>João reconhecido no Corredor</strong><em class="evt-pill ok">Rosto</em></span><time>01:40</time></li>
@@ -239,7 +239,7 @@
       <h2>Veja o Local Vision em ação</h2>
       <p class="sub">Portaria, placas, rostos e relatório de acessos em menos de 3 minutos.</p>
       <div class="promo-video" id="promoVideo">
-        <video controls playsinline preload="none" width="1920" height="1080" poster="assets/videos/pt/apresentacao-empresas.jpg" src="assets/videos/pt/apresentacao-empresas.mp4" aria-label="Vídeo: Local Vision para condomínios e empresas, com narração e legendas"></video>
+        <video controls playsinline preload="none" width="1920" height="1080" poster="assets/videos/pt/apresentacao-empresas.jpg?v=20261230" src="assets/videos/pt/apresentacao-empresas.mp4?v=20261230" aria-label="Vídeo: Local Vision para condomínios e empresas, com narração e legendas"></video>
         <button class="promo-play" type="button" hidden><span class="promo-play-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30"><path fill="currentColor" d="M8 5v14l11-7z"/></svg></span><span class="promo-play-label">Assistir ao vídeo · 2 min 52 s</span></button>
       </div>
       <div class="cta-row">
@@ -517,7 +517,7 @@
   </footer>
 
   <a class="wa-fab" href="https://wa.me/5571999391315?text=Ol%C3%A1!%20Vim%20pelo%20site%20do%20Local%20Vision." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg><span>WhatsApp</span></a>
-  <script src="assets/site.js?v=20261223-video" defer></script>
+  <script src="assets/site.js?v=20261230-porta" defer></script>
   <script src="assets/quiz.js?v=20261027" defer></script>
 </body>
 </html>

@@ -107,8 +107,8 @@
       colorClass: "cam-crit",
       verdict: "ATENÇÃO NECESSÁRIA",
       stateClass: "agent-state-warn",
-      summary: "Pessoa com o rosto oculto aproximando-se do perímetro.",
-      detect: "Rosto oculto + aproximação",
+      summary: "Pessoa de capuz mexendo na porta.",
+      detect: "Pessoa + porta",
       zone: "82%",
       action: "Local · 43 ms · imagem privada"
     },
@@ -160,8 +160,8 @@
         colorClass: "cam-crit",
         verdict: "ATTENTION NEEDED",
         stateClass: "agent-state-warn",
-        summary: "Person with a hidden face approaching the perimeter.",
-        detect: "Hidden face + approach",
+        summary: "Hooded person tampering with the door.",
+        detect: "Person + door",
         zone: "82%",
         action: "Local · 43 ms · private image"
       },
